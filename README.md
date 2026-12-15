@@ -1,7 +1,7 @@
 # Owl releases
 
 Signed builds of Owl, a Start/Stop button on ClickUp tasks that runs a
-Toggl Track timer. Latest: **0.33.0**.
+Toggl Track timer. Latest: **0.33.1**.
 
 ## Install on a Linux computer
 
