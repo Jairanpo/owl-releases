@@ -1,0 +1,9 @@
+{
+  "addons": {
+    "course-toggl@jairanpo": {
+      "updates": [
+        { "version": "0.33.2", "update_link": "https://jairanpo.github.io/owl-releases/firefox/owl-0.33.2.xpi" }
+      ]
+    }
+  }
+}
